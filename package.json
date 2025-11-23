@@ -1,0 +1,20 @@
+{
+  "name": "Scrim-s06j1hm",
+  "description": "https://scrimba.com/frontend-path-c0j/~06wf/s08ejc5csl/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "nanoid": "5.1.6",
+    "react-confetti": "6.4.0",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "*"
+  }
+}
